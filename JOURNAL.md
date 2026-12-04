@@ -546,3 +546,24 @@ I also re routed the smt-to-dip boards and updated the width for better clearanc
 None!
 
 In all seriousness though, I've done this over the last like 2 weeks and been pretty busy with other stuff, so the time is a rough estimate based on the effort it felt like to me and the stuff I had to do.
+
+
+# 2026-12-3: Fixed up the SMT-to-DIP boards, reordered them
+
+**Total time spent: 1 hours**
+
+![a schematic](images/2026-12-3_schematic.png)
+The schematic for the new boards
+
+![a pcb](images/2026-12-3_pcb-img.png)
+The new board PCB
+
+## What I did
+I redeisgned the SMT-to-DIP boards to use a new format that would avoid the small board fee. I used 6 pins per board, allowing for 2 independant SOT-23s, along with 3 of each 0603, 0805, and 1206. I also threw in the footprint for the 4.5mm button and a sot-23-6 (so I can use it for other stuff) because I had extra space to meet the minimum threshold.
+
+Then I went ahead and ordered it from JLCPCB. I panalized it (this time using the button that said "panel by JLCPCB" which avoids extra fee) into a 8x4 grid. This was to get the price to EXACTLY $10, which I found out gives me both the $3.30 shipping deal (appears to be for <= $10) AND the $5 coupon (only >= $10). I was able to get the price down to an amazing $3!
+
+The boards just arrived like 40 minutes before I wrote this devlog, so over the weekend I'll get back into this project and start soldering/testing on breadboard!
+
+## Lapse links
+https://lapse.hackclub.com/timelapse/ZKODfqiobEjs
